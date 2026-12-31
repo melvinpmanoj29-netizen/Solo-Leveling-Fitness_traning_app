@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">SYSTEM: AWAKEN</string>
+    <string name="system_header_tag">SYSTEM</string>
+    <string name="nav_status">Status</string>
+    <string name="nav_daily">Daily</string>
+    <string name="nav_dungeons">Dungeons</string>
+    <string name="nav_shadows">Shadows</string>
+    <string name="nav_shop">Shop</string>
+    <string name="hero_banner_desc">Shadow Monarch gate backdrop</string>
+    <string name="dungeon_gate_desc">Dimensional dungeon portal</string>
+    <string name="red_gate_desc">Penalty red rift portal</string>
+    <string name="action_back">Back</string>
+    <string name="action_close">Close</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_analytics">Analytics</string>
+    <string name="action_claim_rewards">CLAIM REWARDS</string>
+    <string name="action_enter_raid">ENTER RAID</string>
+    <string name="action_build_workout">CREATE SPLIT</string>
+</resources>

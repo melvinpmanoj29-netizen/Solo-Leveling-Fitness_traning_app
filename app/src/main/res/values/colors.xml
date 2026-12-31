@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="obsidian_bg">#FF090A0D</color>
+    <color name="obsidian_surface">#FF111318</color>
+    <color name="mana_cyan">#FF00E5FF</color>
+    <color name="shadow_indigo">#FF6366F1</color>
+    <color name="penalty_crimson">#FFFF2E54</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
